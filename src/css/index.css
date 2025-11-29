@@ -1,0 +1,141 @@
+/* --------------------------------------------------
+   GLOBAL ROOT VARIABLES (Gen-Z Aesthetic)
+-------------------------------------------------- */
+:root {
+  --bg-main: #0d0d0f;
+  --bg-card: #141418;
+  --bg-glass: rgba(255, 255, 255, 0.06);
+  --text-primary: #ffffff;
+  --text-secondary: #b4b4b4;
+  --accent: #ff2f74;
+  --accent-hover: #ff4c8c;
+  --radius: 14px;
+  --transition: 0.25s ease;
+
+  font-family: "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  color: var(--text-primary);
+  background-color: var(--bg-main);
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* --------------------------------------------------
+   RESET + BASE
+-------------------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg-main);
+
+  /* Soft atmospheric glow */
+  background-image:
+    radial-gradient(circle at top, rgba(255, 50, 120, 0.1), transparent 70%),
+    radial-gradient(circle at bottom, rgba(140, 90, 255, 0.1), transparent 60%);
+}
+
+
+/* --------------------------------------------------
+   ROOT APP WRAPPER
+-------------------------------------------------- */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* --------------------------------------------------
+   TEXT ELEMENTS
+-------------------------------------------------- */
+a {
+  font-weight: 500;
+  color: var(--accent);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+h1, h2, h3, h4 {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+
+/* --------------------------------------------------
+   BUTTONS
+-------------------------------------------------- */
+button {
+  padding: 0.6em 1.2em;
+  font-size: 1rem;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+
+  color: white;
+  background: var(--accent);
+  font-weight: 600;
+
+  transition: var(--transition);
+}
+
+button:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+
+/* --------------------------------------------------
+   LIGHT MODE SUPPORT
+-------------------------------------------------- */
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg-main: #ffffff;
+    --bg-card: #f2f2f7;
+    --text-primary: #202020;
+    --text-secondary: #444;
+    --bg-glass: rgba(0, 0, 0, 0.06);
+  }
+
+  body {
+    background: #f6f6f6;
+  }
+
+  a {
+    color: #6a4bff;
+  }
+
+  a:hover {
+    color: #5234e8;
+  }
+
+  button {
+    background: #6a4bff;
+  }
+
+  button:hover {
+    background: #5234e8;
+  }
+}

@@ -1,0 +1,102 @@
+/* Home Wrapper */
+.home {
+  padding: 2.5rem 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/* Search Bar Container */
+.search-form {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto 2.5rem;
+  display: flex;
+  gap: 0.9rem;
+  padding: 0 1rem;
+}
+
+
+/* Input Styling */
+.search-input {
+  flex: 1;
+  padding: 0.85rem 1.1rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid transparent;
+  border-radius: 12px;
+
+  color: #fff;
+  font-size: 1rem;
+
+  backdrop-filter: blur(16px);
+  transition: 0.25s ease;
+}
+
+.search-input::placeholder {
+  color: #cfcfcf;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 12px rgba(255, 47, 103, 0.35);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+
+/* Search Button */
+.search-button {
+  padding: 0.85rem 1.7rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ff2f67, #7b4bff);
+  color: white;
+  border: none;
+
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: 0.25s ease;
+}
+
+.search-button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.15);
+}
+
+
+/* Movies Grid */
+.movies-grid {
+  width: 100%;
+  padding: 1rem;
+  display: grid;
+  gap: 1.6rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+
+/* Error Message */
+.error-message {
+  color: #ff4d7c;
+  background: rgba(255, 77, 124, 0.1);
+  border-left: 4px solid #ff4d7c;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  text-align: center;
+  max-width: 500px;
+}
+
+/* Loading */
+.loading {
+  font-size: 1.3rem;
+  opacity: 0.9;
+  text-align: center;
+  margin-top: 2rem;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.4; }
+  100% { opacity: 1; }
+}
